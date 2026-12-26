@@ -1,0 +1,11 @@
+Changes
+LICENSE
+Makefile.PL
+MANIFEST
+README.md
+lib/Log/Drek.pm
+t/00-load.t
+t/log_drek.t
+t/manifest.t
+t/pod-coverage.t
+t/pod.t
