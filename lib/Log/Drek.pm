@@ -9,7 +9,7 @@ use Sys::Syslog    qw( closelog openlog syslog );
 
 =head1 NAME
 
-Log::Drek - One function for logging to syslog, with nothing to set up.
+Log::Drek - One function for logging to syslog, with nothing really to set up.
 
 =head1 VERSION
 
@@ -43,6 +43,8 @@ config, and nothing to open or close.
 Logging never dies. If syslog can not be reached, the message is printed to
 STDERR instead. It can be had printed there as well as logged, see
 L</also_print>.
+
+Created this as I got tired of copying this basically between everything I write.
 
 =head1 IMPORTING
 

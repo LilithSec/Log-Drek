@@ -26,6 +26,8 @@ Log::Drek::also_print(1);
 
 It uses only what comes with Perl.
 
+Created this as I got tired of copying this basically between everything I write.
+
 ## Install
 
 Requires Perl 5.10 or newer.
